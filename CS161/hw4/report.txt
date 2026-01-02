@@ -1,0 +1,15 @@
+1. No, graph1_3 SAT instance is not satisfiable
+
+2. Yes, graph1_4 SAT instance is satisfiable
+
+3. It implies that the graph is both 4 colorable, here is a coloring
+         node = color
+            1 = 1
+            2 = 2
+            3 = 4
+            4 = 1
+            5 = 3
+            6 = 2
+            7 = 3
+
+4. The minimum number of colors for graph 2 is k = 8
